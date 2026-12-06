@@ -1,8 +1,54 @@
 {
-  "_updated_at": "2026-12-05T10:19:40Z",
+  "_updated_at": "2026-12-06T10:02:01Z",
   "_source": "Celestrak GP / GitHub Actions auto-update",
   "_update_interval": "daily at UTC 02:00",
-  "_warnings": [],
+  "_warnings": [
+    {
+      "catnr": 43488,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "catnr": 43175,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "catnr": 42709,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "catnr": 49332,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "catnr": 27820,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "catnr": 36032,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "catnr": 54755,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "catnr": 54756,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "catnr": 56368,
+      "error_type": "ReadTimeout",
+      "message": "HTTPSConnectionPool(host='celestrak.org', port=443): Read timed out. (read timeout=10)"
+    }
+  ],
   "satellites": [
     {
       "name": "SES-12",
@@ -81,24 +127,24 @@
       "catnr": 56367,
       "orbit": "MEO",
       "line0": "O3B MPOWER F4",
-      "line1": "1 56367U 23059A   26339.08072633 -.00000020  00000+0  00000+0 0  9999",
-      "line2": "2 56367   0.0470 338.9339 0007469 264.5776 116.4149  5.00115239 67141"
+      "line1": "1 56367U 23059A   26339.88028877 -.00000020  00000+0  00000+0 0  9998",
+      "line2": "2 56367   0.0469 338.8974 0007462 265.3134 115.7154  5.00115260 67189"
     },
     {
       "name": "O3b mPOWER F5",
       "catnr": 58346,
       "orbit": "MEO",
       "line0": "O3B MPOWER F5",
-      "line1": "1 58346U 23175A   26339.01497499 -.00000020  00000+0  00000+0 0  9991",
-      "line2": "2 58346   0.0616 356.3660 0007221 267.7784  95.7764  5.00115776 57971"
+      "line1": "1 58346U 23175A   26339.81453683 -.00000020  00000+0  00000+0 0  9996",
+      "line2": "2 58346   0.0616 356.2444 0007229 268.6333  95.0430  5.00115791 58014"
     },
     {
       "name": "O3b mPOWER F6",
       "catnr": 58347,
       "orbit": "MEO",
       "line0": "O3B MPOWER F6",
-      "line1": "1 58347U 23175B   26338.91560595 -.00000020  00000+0  00000+0 0  9998",
-      "line2": "2 58347   0.0548 352.2618 0005291 274.0695  93.6113  5.00115655 56892"
+      "line1": "1 58347U 23175B   26339.71516823 -.00000020  00000+0  00000+0 0  9992",
+      "line2": "2 58347   0.0547 352.1390 0005295 274.9103  92.8933  5.00115652 56937"
     }
   ]
 }
